@@ -57,10 +57,13 @@
 //	6. Registration Form: Create fields for name, email and gender with a Submit button. On submission, display the entered information.
 //	7. Simple Calculator: Create a GUI calculator using buttons and ActionListener.
 //	8. Student Marks: Accept marks for three subjects. When Calculate is clicked, display total, percentage and grade.
-//  9. Temperature Converter: Enter Celsius and click a button to convert it to Fahrenheit.//	10. Counter Application: Provide Increase, Decrease and Reset buttons and update a displayed counter.
+//  9. Temperature Converter: Enter Celsius and click a button to convert it to Fahrenheit.
+//	10. Counter Application: Provide Increase, Decrease and Reset buttons and update a displayed counter.
 //	11. Color Selector: Use a JComboBox containing Red, Green and Blue. Change the panel's background based on the selected value.
 //	12. Mouse Tracker: Continuously display the current (x, y) coordinates while the mouse moves over a panel.
-
+
+
+
 
 
 
@@ -69,12 +72,7 @@ class Questions1{
         System.out.println("Hello World! Let's Start with Java 8 Stream API");
         System.out.println("1. Convert all names in a list to uppercase using map()");
         System.out.println("Soluton: ");
-        
-        
-        
-        
-        
-        
+
 
 
 
