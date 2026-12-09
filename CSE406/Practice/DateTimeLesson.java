@@ -64,7 +64,17 @@ class DateTimeLesson{
         // Period: Represents a period of time between two dates.
         // DateTimeFormatter: Formats and parses dates and times.
 
-        DateTimeFormatter myFormat = DateTimeFormatter.ofPattern(dd/mm/yyyy);
-
+        String Date = "17/10/2004";
+        DateTimeFormatter myFormat = DateTimeFormatter.ofPattern("dd/MM/yyyy");
+        LocalDate localDate = LocalDate.parse(Date, myFormat);
+        System.out.println(localDate);
+        // y = year
+        // M = month
+        // d = day
+        // H = hour
+        // m = minute
+        // s = second
+        // S= millisecond
+        // 
     }
 }
