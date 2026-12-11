@@ -40,14 +40,14 @@
 	//	Create JLabel with blue text and a bold 24- point font.
 	//	Create a window containing two buttons with different background colors.
 	//	Draw a rectangle, a circle, and a horizontal
-	//  
 	//
 	//
+	//
 
 
 
 
-//CA Practice: 
+//CA Practice:
 //	1. Display "Mouse Entered" when the mouse enters a component and "Mouse Exited" when it leaves.
 //	1. Create a JPanel. Display the mouse coordinates whenever the user clicks inside the panel.
 //	2. Change a button's text when the mouse enters it and restore the original text when the mouse exits.
@@ -61,6 +61,10 @@
 //	10. Counter Application: Provide Increase, Decrease and Reset buttons and update a displayed counter.
 //	11. Color Selector: Use a JComboBox containing Red, Green and Blue. Change the panel's background based on the selected value.
 //	12. Mouse Tracker: Continuously display the current (x, y) coordinates while the mouse moves over a panel.
+
+
+
+
 
 
 
