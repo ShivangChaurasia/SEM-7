@@ -1,0 +1,29 @@
+The central library system keeps a record of the number of visitors for each of the last 4000 days in an int array. The lib. wants to find the total number of visitors/ Since the arrau is large the work should be divided in smaller.
+write a program that:
+a. creates class TotalFootball that extends RecursiveTask<Long> and works  on a range(start,end) of the visitors.
+b. In compute(), adds the values directly if the range has 500 or fewer elements; otherwise splits the range into two halves.
+c. Use folk() for one half, compute() for the other half, and join( ) to combine both results.
+d. In main(), fills array of 4000 values, runs the task using a ForkJoinPool, and prints the total numbers of visitors.
+
+
+
+Question 2:
+
+A campus cafeteria System takes food orders, supports users from different countries, and manages the working hours and registration dates of the criteria. 
+Develop the following:
+a. Create thread by extending the thread class using anonymous inner class. Its run() method should print "Cafeteria order processed bt <thread name>". Set the 
+thread name to Order-1 and start the thread.
+
+b. Create two threads, one printing "Cooking" and the other printing "Serving". Write code so that "Serving" is always printed only after "cooking" has been completed.
+
+c. Create a locale Object for brazil using the language code "pt" and the country code "BR". Print its display language, display country and display name. Then set it as the default locale and print the defaultlocale.
+
+d. The cafeteria opens at 08:00 and closes at 20:30. write code to find the opening hours as a duration  and print it in form "open for <hours> hours <minutes> minutes".
+
+e. Complete the following code by adding the required statement  to check wheather the registration was done after deadline: 
+LocalDate deadline = LocalDate.of(2026,12,20);
+LocalDate registration = LocalDate.of(2026,12,22);
+
+//Write the required statement here
+boolean late = ---------------------
+Syst.print("Late registration: " + late);
