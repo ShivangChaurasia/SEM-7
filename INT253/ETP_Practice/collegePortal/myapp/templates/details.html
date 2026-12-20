@@ -1,0 +1,14 @@
+{% extends "Home.html" %}
+
+{% block content %}
+    <h1>Registered Student Details</h1>
+    {% for i in data %}
+            <ul>
+                    <li>Name: {{i.name}}</li>
+                    <li>Email: {{i.email}}</li>
+                    <li>Age: {{i.age}}</li>
+                    <li>Phone: {{i.phone}}</li>
+                    <p>======================================</p>
+            </ul>
+        {% endfor %}
+{% endblock  %}

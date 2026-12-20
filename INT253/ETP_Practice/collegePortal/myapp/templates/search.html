@@ -1,0 +1,27 @@
+
+
+{% extends "Home.html" %}
+
+{% block content %}
+    <h1>Searching Page....</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <label>Type Your ID Here and Press Button to Search Records:</label>
+        <br>
+        <br>
+        <input type="text" name="id">
+        <button type="submit">Search</button>
+    </form>
+
+    {% if data %}
+        <ul>
+            <li>Id: {{data.id}}</li>
+            <li>Name: {{data.name}}</li>
+            <li>Email: {{data.email}}</li>
+            <li>Age: {{data.age}}</li>
+            <li>Phone: {{data.phone}}</li>
+        </ul>
+    {% else %}
+        <p style="color:red">{{Error}}</p>
+    {% endif %}
+{% endblock  %}

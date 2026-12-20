@@ -1,0 +1,16 @@
+
+{% extends "Home.html"%}
+
+{% block content %}
+
+<h1>Sign Up</h1>
+
+{% if Error %}
+    <p style="color:red">{{Error}}</p>
+{% endif %}
+<form method="POST">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">Register</button>
+</form>
+{% endblock  %}

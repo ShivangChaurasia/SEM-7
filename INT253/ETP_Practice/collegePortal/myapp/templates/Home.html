@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a>
+        <span>     |      </span>
+        <a href="/details/">Detail Tab</a>
+        <span>     |      </span>
+        <a href="/search/">Search</a>
+        <span>     |      </span>
+        <a href="/login/"><button>Log In</button></a>
+        <span>     |      </span>
+        <a href="/register/"><button>Register</button></a>
+    </nav>
+
+    {% block content %}
+        <h1>This is Landing Page</h1>
+    {% endblock  %}
+
+
+    <footer>
+        <p>2024@Copyright     Practice Template Inheritance</p>
+    </footer>
+</body>
+</html>
