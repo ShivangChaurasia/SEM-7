@@ -1,0 +1,27 @@
+from django.db.models import Count
+from myapp.models import Course, Lesson, Enrollment
+
+#command 1:
+
+c1 = Course.objects.annotate(
+    lc=Count('lessons')
+).filter(lc__gt=10)
+
+for c in c1:
+    print(c.coursename, c.lc)
+
+
+
+#command 2:
+c2 = Course.objects.annotate(
+    ec=Count('enrollments')
+)
+
+for c in c2:
+    print(c.coursename, c.ec)
+
+
+#command 3:
+Enrollment.objects.filter(course_id=1).update(status='archieved')
+
+
